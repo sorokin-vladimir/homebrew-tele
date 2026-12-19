@@ -5,27 +5,27 @@
 class Tele < Formula
   desc "TUI Telegram client"
   homepage "https://github.com/sorokin-vladimir/tele"
-  version "2.1.9"
+  version "2.1.10"
   deprecate! date: "2026-06-19", because: "this tap is deprecated; migrate to sorokin-vladimir/tap"
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.9/tele_darwin_amd64.tar.gz"
-      sha256 "e58ab1c44af4edddf9bcdc4360423790e23ba739fce22b89e8cf3b4eb841fc4b"
+      url "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.10/tele_darwin_amd64.tar.gz"
+      sha256 "9fdc6434798263e6ce59fa0e18d25a56c6034cbd68f3ef1dfc02b1c4aee2cadf"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.9/tele_darwin_arm64.tar.gz"
-      sha256 "da9c2dae310393d29fba9aa16a774d2544bb092bf605578b300b2a8aa9cd0768"
+      url "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.10/tele_darwin_arm64.tar.gz"
+      sha256 "064317347e5e00c5b380b2fb1d737de631ba80c3ef9a87b26f3d1951f89bad49"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.9/tele_linux_amd64.tar.gz"
-      sha256 "25733cb85523a899a9dec8308184267d0443f23b30ab36d4c08fbf064dafc1ad"
+      url "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.10/tele_linux_amd64.tar.gz"
+      sha256 "d35633db447bf062df82e600e3a36fdecdb51544eeafd99d0b178a46d575160a"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.9/tele_linux_arm64.tar.gz"
-      sha256 "3f2fdbed16b535b9cea0403205b0ec3add2a6e7b2ff1ebcb957852cf8156e0ed"
+      url "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.10/tele_linux_arm64.tar.gz"
+      sha256 "64f618f776348afc5cbaf32e843952fe430cc63146f3424cf8cf7b834215c3ed"
     end
   end
 
